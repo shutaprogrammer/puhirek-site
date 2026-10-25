@@ -302,7 +302,7 @@ function e(string $s): string
                             <time datetime="<?php echo $post['published']; ?>">
                                 <?php echo date('F j, Y', strtotime($post['published'])); ?>
                             </time>
-                            &middot; Shuta Saito
+                            &middot; Puhirek
                         </p>
                     <?php endif; ?>
 

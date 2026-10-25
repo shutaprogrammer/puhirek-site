@@ -1,0 +1,5 @@
+# Deny direct access to the raw Markdown sources.
+# Place at: public_html/perl-php/posts/.htaccess
+<FilesMatch "\.md$">
+  Require all denied
+</FilesMatch>

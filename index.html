@@ -55,14 +55,20 @@
           Puhirek
         </a>
 
-        <a
-          class="btn btn-outline-light btn-nav-custom"
-          href="https://www.upwork.com/freelancers/~011ee6853f6a7b73c7?mp_source=share"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Contact on Upwork
-        </a>
+        <div class="d-flex align-items-center gap-3 gap-sm-4">
+          <a class="text-white text-decoration-none small" href="/perl-php/">
+            Articles
+          </a>
+          <a
+            class="btn btn-outline-light btn-nav-custom text-nowrap"
+            href="https://www.upwork.com/freelancers/~011ee6853f6a7b73c7?mp_source=share"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="d-sm-none">Upwork</span>
+            <span class="d-none d-sm-inline">Contact on Upwork</span>
+          </a>
+        </div>
       </div>
     </nav>
     <!-- Masthead-->
@@ -239,6 +245,30 @@
             </div>
           </div>
         </div>
+
+        <!-- Writing -->
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <hr class="my-5" />
+            <h3 class="h4 text-center mb-3">
+              From Perl to PHP — Article Series
+            </h3>
+            <p class="lead text-center">
+              An ongoing series tracing PHP's design back to the language it
+              borrowed from. Reading PHP against Perl explains a great deal of
+              what otherwise looks arbitrary — and that same habit of asking
+              why a system behaves the way it does is what I bring to client
+              work.
+            </p>
+            <p class="text-center mb-4">
+              <strong>Topics:</strong> sigils, regular expressions, arrays and
+              hashes, the CGI era
+            </p>
+            <div class="text-center">
+              <a class="btn btn-primary" href="/perl-php/">Read the series</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -301,6 +331,11 @@
           </div>
           <div class="col-lg-6 h-100 text-center text-lg-end my-auto">
             <ul class="list-inline mb-0">
+              <li class="list-inline-item me-4">
+                <a href="/perl-php/" aria-label="Articles">
+                  <i class="bi-journal-text fs-3"></i>
+                </a>
+              </li>
               <li class="list-inline-item me-4">
                 <a href="mailto:info@puhirek.com" aria-label="Email">
                   <i class="bi-envelope-fill fs-3"></i>
